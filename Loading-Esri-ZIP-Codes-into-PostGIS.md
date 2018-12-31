@@ -11,6 +11,6 @@ If you have Esri software, it's easy to extract a file geodatabase from this lay
 In this example, we are assuming you created a file geodatabase named '<b>usa_zipcodes.gdb</b>' with a feature class named '<b>usa_zip_poly</b>'.
 
 <pre>
-USA_Zip_Code_Boundaries.lpk
+<i> in progress...</i>
 </pre>
 
