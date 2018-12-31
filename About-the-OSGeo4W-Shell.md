@@ -15,7 +15,7 @@ If you use Python for geoprocessing on Windows, you likely know that your deskto
 </td>
 <td>2.x
 </td>
-<td>
+<td>This is typically the default when you open the Windows CMD console.
 </td>
 </tr>
 <tr>
@@ -23,7 +23,7 @@ If you use Python for geoprocessing on Windows, you likely know that your deskto
 </td>
 <td>3.x
 </td>
-<td>
+<td>The easiest way to run these Python scripts is to right-click the file, then select to run or edit with ArcGIS Pro. If you want to run you scripts in a CMD console, Go to the Start Menu, then select the Python Command Prompt.
 </td>
 </tr>
 <tr>
