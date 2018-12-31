@@ -27,7 +27,7 @@ If you use Python for geoprocessing on Windows, you likely know that your deskto
 </td>
 </tr>
 <tr>
-<td>QGIS
+<td>QGIS (v. 3.2+)
 </td>
 <td>3.x
 </td>
