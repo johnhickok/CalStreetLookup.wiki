@@ -1,0 +1,1 @@
+For people coming in from Esri universes, tools like PGAdmin may be a little new.
