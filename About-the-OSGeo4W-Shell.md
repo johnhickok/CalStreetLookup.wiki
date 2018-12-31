@@ -11,17 +11,23 @@ If you use Python for geoprocessing on Windows, you likely know that your deskto
 <tr>
 <td>ArcGIS Desktop</td>
 <td>2.x</td>
-<td>This is typically the default when you open the Windows CMD console.</td>
+<td>This is typically the default when you run your scripts in the Windows CMD console.</td>
 </tr>
 <tr>
 <td>ArcGIS Pro</td>
 <td>3.x</td>
-<td>The easiest way to run these Python scripts is to right-click the file, then select to run or edit with ArcGIS Pro. If you want to run you scripts in a CMD console, Go to the Start Menu, select ArcGIS, then select the <b>Python Command Prompt</b>.</td>
+<td>The easiest way?
+<ul>
+<li>In Windows Explorer, right-click your script and select <b>Run with ArcGIS Pro</b>.</li>
+<li>Go to the Windows Start Menu, select ArcGIS, then select the <b>Python Command Prompt</b>. Navigate this console window to your folder and run your script.</li>
+</ul>
+</td>
 </tr>
 <tr>
-<td>QGIS (v. 3.2+)</td>
+<td>QGIS (v. 3.4+)</td>
 <td>3.x</td>
-<td>QGIS installations come with the <b>OSGeo4W Shell</b>, which sets up the environment for running GDAL/OGR on the command line or in your Python scripts.</td>
+<td>Open the <b>OSGeo4W Shell</b>, navigate to your folder, and run your script.
+</td>
 </tr>
 </tbody>
 </table>
