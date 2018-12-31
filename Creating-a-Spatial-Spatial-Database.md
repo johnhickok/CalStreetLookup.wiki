@@ -28,7 +28,7 @@ Select your new database, then in the <b>Tools</b> menu, select the <b>Query Too
 </tr>
 </table>
 <p>
-This last step is needed to spatially enable your database. This step is needed for PostGIS' wide array of geospatial tools to work with your data in this database.
+This last step is needed to spatially enable your database. This step is needed for PostGIS' wide array of geospatial tools to work with your data in this database. Use the tool that looks like a lightning bolt to run the query.
 </p>
 <table>
 <tr>
@@ -37,3 +37,6 @@ This last step is needed to spatially enable your database. This step is needed 
 </td>
 </tr>
 </table>
+<p>
+That's about it!
+</p>
