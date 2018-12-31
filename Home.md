@@ -6,6 +6,6 @@ This is a work in progress...
 <li>About the OSGeo4W Shell and your Python environments</li>
 <li><a href="https://github.com/johnhickok/CalStreetLookup/wiki/Creating-a-Spatial-Spatial-Database">Creating a Spatial Database in PostGIS</a></li>
 <li><a href="https://github.com/johnhickok/CalStreetLookup/wiki/Loading-Esri-ZIP-Codes-into-PostGIS">Loading Esri ZIP Codes into PostGIS</a></li>
-<li><a href="https://github.com/johnhickok/CalStreetLookup/wiki/File-Descriptions">File Descriptions</a></li>
+<li><a href="https://github.com/johnhickok/CalStreetLookup/wiki/File-Descriptions">File Descriptions in this Repository</a></li>
 </ul>
 </p>
