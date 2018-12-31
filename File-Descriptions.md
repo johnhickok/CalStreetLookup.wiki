@@ -6,7 +6,7 @@ Here are a few brief file descriptions. It is best that you open a Windows CMD s
 <li><b>process_1.bat</b> This file uses the scripts below to convert roads shapefiles to CSV. When done, close the CMD shell.</li>
 </ul>
 <ul type="circle">
-<li><b>extract_roads.py</b> Python script extracts the shapefiles with 'road' in the name, then renames the files for norcal and socal regions.</li>
+<li><b>extract_roads.py</b> Python script extracts the shapefiles with 'road' in the name, then renames the files for Northern Calfiornia ('norcal') and Southern California ('socal') regions.</li>
 <li><b>shp2csv.py</b> Python script converts shapefiles to CSV files. More information on the libraries used can be found in the <a href="https://pcjericks.github.io/py-gdalogr-cookbook">Python GDAL/OGR Cookbook</a>.</li>
 </ul>
 </p>
