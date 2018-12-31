@@ -23,7 +23,7 @@ If you use Python for geoprocessing on Windows, you likely know that your deskto
 </td>
 <td>3.x
 </td>
-<td>The easiest way to run these Python scripts is to right-click the file, then select to run or edit with ArcGIS Pro. If you want to run you scripts in a CMD console, Go to the Start Menu, then select the Python Command Prompt.
+<td>The easiest way to run these Python scripts is to right-click the file, then select to run or edit with ArcGIS Pro. If you want to run you scripts in a CMD console, Go to the Start Menu, select ArcGIS, then select the <b>Python Command Prompt</b>.
 </td>
 </tr>
 <tr>
@@ -31,7 +31,7 @@ If you use Python for geoprocessing on Windows, you likely know that your deskto
 </td>
 <td>3.x
 </td>
-<td>
+<td>QGIS installations come with the <b>OSGeo4W Shell</b>, which sets up the environment for running GDAL/OGR on the command line or in your Python scripts.
 </td>
 </tr>
 </table>
