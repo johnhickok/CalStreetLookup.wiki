@@ -7,7 +7,7 @@ If you use Python for geoprocessing on Windows, you likely know that your deskto
 </td>
 <td><b>Python Version</b>
 </td>
-<td><b>REM</b>
+<td><b>Remarks</b>
 </td>
 </tr>
 <tr>
