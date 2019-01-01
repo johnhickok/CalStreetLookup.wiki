@@ -16,7 +16,7 @@ Here are a few brief file descriptions. It is best that you open a Windows CMD s
 </ul>
 <ul type="circle">
 <li><b>convert_utf8.py</b> The process begins with this Python script that removes Non-UTF8 characters via the <a href="https://pypi.org/project/Unidecode/">Unidecode</a> library. OpenStreetMap (OSM) data is maintained by people using a wide variety of keyboards all over the world. This step ensures PostGIS runs smoothly.</li>
-<li><b><a href="https://www.gdal.org/ogr2ogr.html">ogr2ogr</a></b> The next step in this process uses ogr2ogr on the command line to load your cleaned CSVs into PostGIS.</li>
+<li><b><a href="https://www.gdal.org/ogr2ogr.html">ogr2ogr</a></b> The next step in this process uses ogr2ogr statements in this batch file on the command line to load your cleaned CSVs into PostGIS as tables for norcal and socal regions.</li>
 <li><b>merge_join.py</b> Python script merges norcal and socal PostGIS tables into one, cleans out overlapping features, spatially joins statewide ZIP Code polygon information to OSM road features, drops unneeded temporary tables, then exports the final list into a file streetz.csv.</li>
 <li><b>make_sqlite_db.py</b> Python script creates a SQLite database with an indexed table from streets.csv.</li>
 <li><b>streetzip.py</b> Python script that takes user input for ZIP Code, street name, or Postal city, outputs values into a text file, then opens it like a web page.</li>
