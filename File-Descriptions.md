@@ -3,7 +3,7 @@ A Few Brief File Descriptions
 Here are a few brief file descriptions. It is best that you open a Windows CMD shell and navigate to the folder these scripts are in. You'll want to copy/paste line per line from the batch files into your CMD shell first to make sure everything is running.
 <p>
 <ul>
-<li><b>process_1.bat</b> This file uses the scripts below to convert roads shapefiles to CSV. When done, close the CMD shell.</li>
+<li><b>process_1.bat</b> This batch file uses the scripts below to convert roads shapefiles to CSV. When done, close the CMD shell.</li>
 </ul>
 <ul type="circle">
 <li><b>extract_roads.py</b> Python script extracts the shapefiles with 'road' in the name, then renames the files for Northern Calfiornia ('norcal') and Southern California ('socal') regions.</li>
