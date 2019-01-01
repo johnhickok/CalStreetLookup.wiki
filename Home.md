@@ -1,6 +1,5 @@
 Welcome to the CalStreetLookup wiki!
 
-This is a work in progress...
 <p>
 <ul>
 <li><a href="https://github.com/johnhickok/CalStreetLookup/wiki/About-the-OSGeo4W-Shell">About the OSGeo4W Shell and Your Python Environments</a></li>
