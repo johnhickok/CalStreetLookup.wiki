@@ -28,7 +28,7 @@ Select your new database, then in the <b>Tools</b> menu, select the <b>Query Too
 </tr>
 </table>
 <p>
-This last step is needed to spatially enable your database. This step is needed for PostGIS' wide array of geospatial tools to work with your data in this database. Use the tool that looks like a lightning bolt to run the query.
+This last step is needed to spatially enable your database. The line of SQL below activates the wide array of tools you'll use for working with spatially enabled tables. After typing your statement, click the button that looks like a lightning bolt to run the query.
 </p>
 <table>
 <tr>
