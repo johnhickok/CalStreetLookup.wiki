@@ -35,7 +35,7 @@ Desktop GIS software usually comes with powerful sets of tools you can use for a
 The scripts <b>process_1.bat</b> and <b>process_2.bat</b> each have a line of code in them that convert your batch file to an OSGeo4W shell when needed. Since importing external Python libraries into the OSGeo4W shell is a pain with PIP or Conda, it was easier to break the batch files into two processes. Since <b>convert_utf8.py</b> requires using <a href="https://pypi.org/project/pip/">pip</a> to install the <a href="https://pypi.org/project/Unidecode/">Unidecode</a> Python library, <b>process_2.bat</b> runs it in Python 2.x before transforming CMD into an OSGeo4W shell.
 </p>
 <p>
-The way I set these scripts up was an easy way to introduce newbies to scripting with GDAL and Python. Tech savvy users might consider following some of the steps on <a href="https://trac.osgeo.org/osgeo4w/wiki/ExternalPythonPackages">this page</a>.
+The two batch files were the easiest way to set the scripts up for Windows users who want to jump into Python and GDAL. Tech Savvy Windows users might consider following some of the steps on <a href="https://trac.osgeo.org/osgeo4w/wiki/ExternalPythonPackages">this page</a>.
 </p>
 <p>
 Mac and Linux users have it easier, since they typically run Esri products on a virtual machine if at all.
