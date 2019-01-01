@@ -1,5 +1,5 @@
 <p>
-It's possible that tools like <a href="https://www.pgadmin.org/">PG Admin</a> may be a little new to you, so this page was created. PG Admin is a GUI-driven tool meant for making administrating your PostGres environment easy. Though the open source project has its own site, it's typically included with your Postgres + PostGIS download. Hopefully you created a login password when you installed it, so use it now.
+It's possible that tools like <a href="https://www.pgadmin.org/">PG Admin</a> may be a little new to you, so this page was created. PG Admin is a GUI-driven tool meant for making administrating your PostGresSQL environment easy. Though the open source project has its own site, it's typically included with your Postgres + PostGIS download. Hopefully you created a login password when you installed it, so use it now.
 </p>
 <p>
 <img src="img/pgadmin1.png" alt="Welcome to PG Admin">
