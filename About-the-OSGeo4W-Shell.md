@@ -1,43 +1,18 @@
 <p>
-Desktop GIS software usually comes with powerful sets of tools you can use for automating your geoprocessing. Windows users who have ArcGIS Desktop, ArcGIS Pro, and QGIS installed on the same PC understand that each has its own separate Python environment. Sadly, not all Python packages play nicely together!
-</p>
-<table>
-<tbody>
-<tr>
-<th><b>Desktop Installation</b></th>
-<th><b>Python Version</b></th>
-<th><b>Remarks</b></th>
-</tr>
-<tr>
-<td>ArcGIS Desktop</td>
-<td>2.x</td>
-<td>This is typically the default when you run your scripts in the Windows CMD console.</td>
-</tr>
-<tr>
-<td>ArcGIS Pro</td>
-<td>3.x</td>
-<td>The easiest way?
-<ul>
-<li>In Windows Explorer, right-click your script and select <b>Run with ArcGIS Pro</b>, OR...</li>
-<li>Go to the Windows Start Menu, select ArcGIS, then select the <b>Python Command Prompt</b>. Navigate this console to your folder and run your script.</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td>QGIS (v. 3.4+)</td>
-<td>3.x</td>
-<td>Open the <b>OSGeo4W Shell</b>, navigate to your folder, and run your script.
-</td>
-</tr>
-</tbody>
-</table>
-<p>
-The scripts <b>process_1.bat</b> and <b>process_2.bat</b> each have a line of code in them that convert your batch file to an OSGeo4W shell when needed. Since importing external Python libraries into the OSGeo4W shell is a pain with PIP or Conda, it was easier to break the batch files into two processes. Since <b>convert_utf8.py</b> requires using <a href="https://pypi.org/project/pip/">pip</a> to install the <a href="https://pypi.org/project/Unidecode/">Unidecode</a> Python library, <b>process_2.bat</b> runs it in Python 2.x before transforming CMD into an OSGeo4W shell.
+<img src="img/osgeo4w1.png" alt="The OSGEO4W shell">
 </p>
 <p>
-The two batch files were the easiest way to set the scripts up for Windows users who want to jump into Python and GDAL. Tech Savvy Windows users might consider following some of the steps on <a href="https://trac.osgeo.org/osgeo4w/wiki/ExternalPythonPackages">this page</a>.
+The OSGEO4W shell provides an environment for MS Windows to use the Open Source Geospatial Ecosystem without interfering the environments that come with Esri's ArcGIS Desktop and ArcGIS Pro environments. This shell provides a wealth of geoprocessing tools, including the <a href="https://pcjericks.github.io/py-gdalogr-cookbook/">ogr</a> and <a href="http://initd.org/psycopg/docs/index.html">psycopg2</a> Python libraries.
+</p>
+<p>
+OpenStreetMap (OSM) data is maintained by people all over the world speaking different languages using keyboards with different character sets. Merely setting Postgres your database with Latin or other character sets isn't enough to prevent your PostGIS scripts from crashing, so convert_utf8.py was created to force street names into UTF-8 versions of street names that any geocoding engines can work with. The script convert_utf8.py uses the <a href="https://pypi.org/project/Unidecode/">Unidecode</a> Python library, and you will need to install it into your OSGEO4W environment. Simply open the OSGEO4W, and enter the text below.
+</p>
+<pre>
+python -m pip install Unidecode
+</pre>
+<p>
+If your workplace security settings block pip from accessing the web, downloading the Python wheel file usually works.
 </p>
 <p>
 Mac and Linux users have it easier, since they typically run Esri products on a virtual machine if at all.
 </p>
-
