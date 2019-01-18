@@ -16,6 +16,6 @@ Here are a few brief file descriptions. It is best that you open a Windows CMD s
 </p>
 <p>
 <ul>
-<li><b>streetzip.py</b> is not part of <i>run_this_batch.bat</i>, but is used for taking user input for ZIP Code, street name, or Postal city, querying SQLite database streetz.db, outputting street names in alphabetical order into a text file, which it opens.</li>
+<li><b>streetzip.py</b> is not part of <i>run_this_batch.bat</i>, but is used for taking user input for ZIP Code, street name, or Postal city, querying SQLite database streetz.db, outputting street names in alphabetical order into a text file, which it opens. You can use this script to test your results.</li>
 </ul>
 </p>
