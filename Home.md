@@ -2,7 +2,7 @@ Welcome to the CalStreetLookup wiki!
 
 <p>
 <ul>
-<li><a href="https://github.com/johnhickok/CalStreetLookup/wiki/About-the-OSGeo4W-Shell">About the OSGeo4W Shell and Your Python Environments, including Unidecode installation</a></li>
+<li><a href="https://github.com/johnhickok/CalStreetLookup/wiki/About-the-OSGeo4W-Shell">About the OSGeo4W Shell and Your Python Environments, including Unidecode Installation</a></li>
 <li><a href="https://github.com/johnhickok/CalStreetLookup/wiki/Creating-a-Spatial-Spatial-Database">Creating a Spatial Database in PostGIS</a></li>
 <li><a href="https://github.com/johnhickok/CalStreetLookup/wiki/Loading-Esri-ZIP-Codes-into-PostGIS">Loading Esri ZIP Codes Into PostGIS</a></li>
 <li><a href="https://github.com/johnhickok/CalStreetLookup/wiki/File-Descriptions">File Descriptions in This Repository</a></li>
