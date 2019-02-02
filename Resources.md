@@ -15,12 +15,12 @@ A few helpful resources are listed below. Happy coding!
 
 <tr>
 <td></td>
-<td><a href="http://postgis.net/documentation/">PostGIS Documentation</a></td>
+<td><a href="https://github.com/psycopg/psycopg2">Psycopg Home Page</a></td>
 </tr>
 
 <tr>
 <td></td>
-<td><a href="https://github.com/psycopg/psycopg2">Psycopg Home Page</a></td>
+<td><a href="http://postgis.net/documentation/">PostGIS Documentation</a></td>
 </tr>
 
 </table>
