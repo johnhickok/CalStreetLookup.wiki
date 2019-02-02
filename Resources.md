@@ -10,7 +10,7 @@ A few helpful resources are listed below. Happy coding!
 
 <tr>
 <td></td>
-<td><a href="https://pypi.org/project/Unidecode/>Unidecode Libary Home Page</a></td>
+<td><a href="https://pypi.org/project/Unidecode/">Unidecode Libary Home Page</a></td>
 </tr>
 
 <tr>
