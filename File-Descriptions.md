@@ -1,6 +1,6 @@
 A Few Brief File Descriptions
 
-Here are a few brief file descriptions. It is best that you open a Windows CMD shell and navigate to the folder these scripts are in. Before running <b>run_this_batch.bat</b>,  you'll want test/debug each of the Python scripts in IDLE or similar to make sure the scripts match your PC settings.
+Here are a few brief file descriptions of the scripts in this repository . It is best that you open a Windows CMD shell and navigate to the folder these scripts are in. Before running <b>run_this_batch.bat</b>,  you'll want test/debug each of the Python scripts in IDLE or similar to make sure the scripts match your PC settings.
 <p>
 <ul>
 <li><b>run_this_batch.bat</b> runs everything, switching the Windows CMD Console to the OSGEO4W environment when needed.</li>
